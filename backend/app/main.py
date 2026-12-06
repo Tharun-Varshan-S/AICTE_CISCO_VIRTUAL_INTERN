@@ -4,6 +4,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.api.routes import auth, cases, dashboard, diagnose, reviews
 from app.database import Base, engine
 
+import utils.transport
+import utils.session
 # Create tables
 Base.metadata.create_all(bind=engine)
 
